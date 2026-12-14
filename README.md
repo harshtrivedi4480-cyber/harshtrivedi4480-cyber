@@ -1,383 +1,332 @@
-<!-- ========================= HEADER ========================= -->
+ <!-- ===================== HERO SECTION ===================== -->
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=900&color=FF2B2B&center=true&vCenter=true&width=850&height=60&lines=HARSH+TRIVEDI;FULL+STACK+WEB+DEVELOPER"
-    alt="Harsh Trivedi"
-  />
-</p>
+<div align="center">
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=900&color=FFFFFF&center=true&vCenter=true&width=750&height=35&lines=React.js+%7C+Node.js+%7C+MongoDB+%7C+TypeScript;Building+Modern+%26+Responsive+Web+Experiences;Learning+%7C+Building+%7C+Debugging+%7C+Shipping"
-    alt="Full Stack Developer"
-  />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&duration=2500&pause=800&color=FF3030&center=true&vCenter=true&width=900&height=70&lines=HARSH+TRIVEDI;SOFTWARE+%26+WEB+DEVELOPER;BUILDING+IDEAS+INTO+REALITY" alt="Harsh Trivedi" />
 
-<p align="center">
-  <a href="https://github.com/harshtrivedi4480-cyber">
-    <img src="https://img.shields.io/badge/GITHUB-FOLLOW-FF2B2B?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/harsh-trivedi-6b972539/">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-FF2B2B?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0D0D" alt="LinkedIn" />
-  </a>
-</p>
+### SOFTWARE & WEB DEVELOPER
 
-<p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=harshtrivedi4480-cyber&label=PROFILE%20VIEWS&color=FF2B2B&style=for-the-badge"
-    alt="Profile Views"
-  />
-</p>
+**React.js • JavaScript • TypeScript • Node.js • MongoDB**
 
----
+*REST APIs | Building Modern Applications & Software Solutions*
 
-<!-- ========================= INTRO ========================= -->
-
-<h2 align="center">⚡ WHO AM I?</h2>
-
-<p align="center">
-  <b>FULL STACK WEB DEVELOPER</b> • COMPUTER SCIENCE STUDENT • BUILDER
-</p>
-
-<p align="center">
-  I'm <b>Harsh Trivedi</b>, a Computer Science student and aspiring
-  <b>Full Stack Web Developer</b> from Udaipur, Rajasthan, India.
-  <br /><br />
-  I build responsive websites and web applications using modern frontend
-  and backend technologies, while continuously improving my development,
-  problem-solving and DSA skills.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-FULL%20STACK%20WEB%20DEVELOPMENT-FF2B2B?style=for-the-badge&labelColor=0D0D0D" />
-  <img src="https://img.shields.io/badge/REACT-JAVASCRIPT-FF2B2B?style=for-the-badge&labelColor=0D0D0D" />
-  <img src="https://img.shields.io/badge/NODE-MONGODB-FF2B2B?style=for-the-badge&labelColor=0D0D0D" />
-</p>
-
----
-
-<!-- ========================= ABOUT ========================= -->
-
-<h2 align="center">👨‍💻 ABOUT ME</h2>
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-
-### 🚀 WHAT I BUILD
-
-- Responsive Web Applications
-- Modern Frontend Interfaces
-- REST API Based Applications
-- Full Stack Web Projects
-- Database Integrated Applications
-- Interactive & User-Friendly Websites
-
-    </td>
-
-    <td width="50%" align="center">
-
-### 🔥 CURRENTLY LEARNING
-
-- Data Structures & Algorithms
-- Full Stack Development
-- Advanced React.js
-- TypeScript
-- Node.js & REST APIs
-- MongoDB & Backend Development
-
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/BUILD-CODE-FF2B2B?style=flat-square&labelColor=0D0D0D" />
-  <img src="https://img.shields.io/badge/LEARN-IMPROVE-FF2B2B?style=flat-square&labelColor=0D0D0D" />
-  <img src="https://img.shields.io/badge/SHIP-REPEAT-FF2B2B?style=flat-square&labelColor=0D0D0D" />
-</p>
-
----
-
-<!-- ========================= PROJECTS ========================= -->
-
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
-
-<table width="100%">
-  <tr>
-
-    <td width="50%" align="center">
-
-### 🌆 UDAIPUR EXPLORER
-
-A modern travel platform for discovering
-Udaipur's places, food, stays, experiences
-and hidden gems.
-
-**Tech**
-
-`React.js` • `TypeScript` • `Vite`  
-`Tailwind CSS` • `Framer Motion` • `Leaflet`
-
-<br />
-
-<a href="https://github.com/harshtrivedi4480-cyber/udaipur-explorer">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-FF2B2B?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D" />
-</a>
-
-    </td>
-
-    <td width="50%" align="center">
-
-### 🎬 CINEVAULT
-
-A responsive movie discovery web application
-for searching, exploring and discovering movies.
-
-**Tech**
-
-`React.js` • `JavaScript`  
-`API Integration` • `Responsive UI`
-
-<br />
+<br/>
 
 <a href="https://github.com/harshtrivedi4480-cyber">
-<img src="https://img.shields.io/badge/GITHUB-FF2B2B?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D" />
+<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/harsh-trivedi-6b972539/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/harshtrivedi4480-cyber?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-FF3030?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-    </td>
+<br/><br/>
 
-  </tr>
+<img src="https://komarev.com/ghpvc/?username=harshtrivedi4480-cyber&style=for-the-badge&color=FF3030&label=PROFILE+VIEWS" />
 
-  <tr>
-
-    <td width="50%" align="center">
-
-### ☕ AROMA CAFÉ
-
-A modern and responsive café website
-focused on clean design and user experience.
-
-**Tech**
-
-`HTML` • `CSS` • `JavaScript`  
-`Responsive Design`
-
-<br />
-
-<a href="https://github.com/harshtrivedi4480-cyber/aroma-cafe-website">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-FF2B2B?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D" />
-</a>
-
-    </td>
-
-    <td width="50%" align="center">
-
-### 🌦️ LIVE WEATHER OBSERVATORY
-
-A weather application displaying live weather
-information through an interactive interface.
-
-**Tech**
-
-`React.js` • `JavaScript`  
-`API Integration` • `Responsive UI`
-
-<br />
-
-<a href="https://github.com/harshtrivedi4480-cyber/live-weather-observatory">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-FF2B2B?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D" />
-</a>
-
-    </td>
-
-  </tr>
-</table>
+</div>
 
 ---
 
-<!-- ========================= TECH STACK ========================= -->
+<!-- ===================== ABOUT SECTION ===================== -->
 
-<h2 align="center">🛠️ TECH STACK</h2>
+<h2 align="center">◈ ABOUT ME</h2>
 
-<p align="center">
-  <b>LANGUAGES & WEB</b>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" />
-</p>
+I'm **Harsh Trivedi**, a Computer Science student and Software & Web Developer from **Udaipur, Rajasthan, India**.
 
-<p align="center">
-  <b>FRONTEND</b>
-</p>
+I enjoy transforming ideas into functional, modern and user-friendly digital experiences. My focus is on developing responsive web applications, building scalable software solutions and exploring modern technologies.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark" />
-</p>
+I work across frontend and backend development, integrating APIs, databases and authentication systems to create practical applications.
 
-<p align="center">
-  <b>BACKEND & DATABASE</b>
-</p>
+**I believe in building, experimenting, solving problems and continuously improving.**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" />
-</p>
+</div>
 
-<p align="center">
-  <b>TOOLS & DEPLOYMENT</b>
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/REST%20APIs-FF2B2B?style=for-the-badge&labelColor=0D0D0D" />
-  <img src="https://img.shields.io/badge/AUTHENTICATION-FF2B2B?style=for-the-badge&labelColor=0D0D0D" />
-  <img src="https://img.shields.io/badge/DATABASE%20INTEGRATION-FF2B2B?style=for-the-badge&labelColor=0D0D0D" />
-  <img src="https://img.shields.io/badge/RESPONSIVE%20DESIGN-FF2B2B?style=for-the-badge&labelColor=0D0D0D" />
-</p>
+| AREA | FOCUS |
+|:---:|:---|
+| 💻 Development | Modern Web Applications |
+| ⚡ Frontend | React.js, JavaScript, TypeScript |
+| ⚙️ Backend | Node.js, Express.js, REST APIs |
+| 🗄️ Database | MongoDB |
+| 🚀 Deployment | Vercel, Git & GitHub |
+| 🎯 Growth | DSA, Problem Solving & Software Engineering |
+
+</div>
 
 ---
 
-<!-- ========================= DEVELOPMENT ========================= -->
+<!-- ===================== TECH STACK ===================== -->
 
-<h2 align="center">🔥 DEVELOPMENT FOCUS</h2>
+<h2 align="center">◈ TECHNOLOGIES & TOOLS</h2>
+
+<div align="center">
+
+### LANGUAGES
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,java,python,c,cpp&theme=dark" />
+
+### FRONTEND DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite,nextjs&theme=dark" />
+
+### BACKEND & DATABASE
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase&theme=dark" />
+
+### TOOLS & PLATFORMS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman&theme=dark" />
+
+</div>
+
+---
+
+<!-- ===================== WHAT I DO ===================== -->
+
+<h2 align="center">◈ WHAT I DO</h2>
 
 <table width="100%">
-  <tr>
+<tr>
+<td width="50%" valign="top">
 
-    <td width="33%" align="center">
+<h3 align="center">⚡ FRONTEND ENGINEERING</h3>
 
-### 💻 FRONTEND
+- Responsive Website Development
+- Modern React Applications
+- Interactive User Interfaces
+- TypeScript Development
+- UI Design & Optimization
+- Component-Based Architecture
 
-React.js  
-JavaScript  
-TypeScript  
-Tailwind CSS
+</td>
+<td width="50%" valign="top">
 
-    </td>
+<h3 align="center">⚙️ SOFTWARE DEVELOPMENT</h3>
 
-    <td width="33%" align="center">
+- REST API Development
+- Backend Integration
+- Authentication Systems
+- MongoDB Database Integration
+- Application Logic
+- Full Stack Development
 
-### ⚙️ BACKEND
-
-Node.js  
-Express.js  
-REST APIs  
-Authentication
-
-    </td>
-
-    <td width="33%" align="center">
-
-### 🗄️ DATABASE & TOOLS
-
-MongoDB  
-Git & GitHub  
-Vercel  
-VS Code
-
-    </td>
-
-  </tr>
+</td>
+</tr>
 </table>
 
 ---
 
-<!-- ========================= GITHUB ========================= -->
+<!-- ===================== FEATURED PROJECTS ===================== -->
 
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
+<h2 align="center">◈ SELECTED PROJECTS</h2>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats-fast.vercel.app/api?username=harshtrivedi4480-cyber&show_icons=true&hide_border=false&bg_color=0D0D0D&title_color=FF2B2B&text_color=FFFFFF&icon_color=FF2B2B&border_color=FF2B2B&border_radius=8"
-    width="48%"
-    alt="Harsh GitHub Stats"
-  />
-
-  <img
-    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=harshtrivedi4480-cyber&layout=compact&hide_border=false&bg_color=0D0D0D&title_color=FF2B2B&text_color=FFFFFF&border_color=FF2B2B&border_radius=8"
-    width="40%"
-    alt="Harsh Top Languages"
-  />
+A collection of applications and software projects built through experimentation, creativity and practical development.
 </p>
 
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🌆 UDAIPUR EXPLORER</h3>
+
 <p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=harshtrivedi4480-cyber&theme=dark&hide_border=false&background=0D0D0D&border=FF2B2B&ring=FF2B2B&fire=FF2B2B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF2B2B&sideLabels=FFFFFF&dates=AAAAAA"
-    width="55%"
-    alt="GitHub Streak"
-  />
+<img src="https://img.shields.io/badge/TRAVEL%20%26%20DISCOVERY-FF3030?style=flat-square" />
+</p>
+
+A modern travel discovery platform designed to explore Udaipur's destinations, food, stays, experiences and hidden gems.
+
+**Technology**
+
+`React.js` `TypeScript` `Vite` `Tailwind CSS` `Leaflet`
+
+<p align="center">
+<a href="https://github.com/harshtrivedi4480-cyber/udaipur-explorer">
+<img src="https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://udaipur-explorer.vercel.app">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-FF3030?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🎬 CINEVAULT</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/MOVIE%20DISCOVERY-FF3030?style=flat-square" />
+</p>
+
+A movie discovery application featuring movie exploration, search functionality and a responsive user interface.
+
+**Technology**
+
+`React.js` `JavaScript` `API Integration` `CSS`
+
+<p align="center">
+<a href="https://github.com/harshtrivedi4480-cyber">
+<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">☕ AROMA CAFÉ</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/WEB%20DESIGN-FF3030?style=flat-square" />
+</p>
+
+A modern café website featuring an attractive interface, responsive layouts and a clean browsing experience.
+
+**Technology**
+
+`HTML` `CSS` `JavaScript` `Responsive Design`
+
+<p align="center">
+<a href="https://github.com/harshtrivedi4480-cyber/aroma-cafe-website">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🌦️ LIVE WEATHER OBSERVATORY</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/WEATHER%20APPLICATION-FF3030?style=flat-square" />
+</p>
+
+A weather application providing live weather information through API integration and an interactive interface.
+
+**Technology**
+
+`React.js` `JavaScript` `REST API` `CSS`
+
+<p align="center">
+<a href="https://github.com/harshtrivedi4480-cyber/live-weather-observatory">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://github.com/harshtrivedi4480-cyber?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW%20ALL%20PROJECTS-FF3030?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 </p>
 
 ---
 
-<!-- ========================= CONTRIBUTIONS ========================= -->
+<!-- ===================== GITHUB ANALYTICS ===================== -->
 
-<h2 align="center">🐍 CONTRIBUTION JOURNEY</h2>
+<h2 align="center">◈ GITHUB ANALYTICS</h2>
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
-    width="90%"
-    alt="GitHub Contribution Snake"
-  />
-</p>
+<div align="center">
 
----
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=harshtrivedi4480-cyber&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF3030&text_color=FFFFFF&icon_color=FF3030&include_all_commits=true" alt="GitHub Stats" />
 
-<!-- ========================= GOALS ========================= -->
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=harshtrivedi4480-cyber&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF3030&text_color=FFFFFF" alt="Top Languages" />
 
-<h2 align="center">🎯 CURRENT GOALS</h2>
+<br/><br/>
 
-<p align="center">
+<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=harshtrivedi4480-cyber&theme=dark&hide_border=true&background=0D1117&ring=FF3030&fire=FF3030&currStreakLabel=FF3030" alt="GitHub Streak" />
 
-`DSA` • `Full Stack Development` • `Real World Projects`
-<br />
-`Clean Code` • `Problem Solving` • `Continuous Learning`
-
-</p>
+</div>
 
 ---
 
-<!-- ========================= CONNECT ========================= -->
+<!-- ===================== CONTRIBUTION GRAPH ===================== -->
 
-<h2 align="center">🤝 LET'S CONNECT</h2>
+<h2 align="center">◈ CONTRIBUTION ACTIVITY</h2>
 
-<p align="center">
-  <i>
-    Interested in web development, full-stack projects,
-    open-source collaboration or technology?
-  </i>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/harsh-trivedi-6b972539/">
-    <img
-      src="https://img.shields.io/badge/LINKEDIN-CONNECT-FF2B2B?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0D0D"
-      alt="LinkedIn"
-    />
-  </a>
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
 
-  <a href="https://github.com/harshtrivedi4480-cyber">
-    <img
-      src="https://img.shields.io/badge/GITHUB-FOLLOW-FF2B2B?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D"
-      alt="GitHub"
-    />
-  </a>
-</p>
+</div>
 
 ---
 
-<p align="center">
-  <b>BUILD • CODE • LEARN • GROW</b>
-</p>
+<!-- ===================== CURRENT FOCUS ===================== -->
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=3500&pause=1000&color=FF2B2B&center=true&vCenter=true&width=650&height=30&lines=Thanks+for+visiting+my+profile+%F0%9F%94%A5;Keep+Building.+Keep+Learning.+Keep+Growing."
-    alt="Footer"
-  />
-</p>
+<h2 align="center">◈ CURRENT FOCUS</h2>
+
+<div align="center">
+
+| 🎯 LEARNING | 🚀 BUILDING | 💡 IMPROVING |
+|:---:|:---:|:---:|
+| Data Structures & Algorithms | Real-World Applications | Problem Solving |
+| Advanced React.js | Full Stack Projects | Clean Code |
+| TypeScript | REST API Integration | Software Design |
+| Backend Development | Modern Web Solutions | Development Skills |
+
+</div>
+
+---
+
+<!-- ===================== DEVELOPER MINDSET ===================== -->
+
+<h2 align="center">◈ DEVELOPER MINDSET</h2>
+
+<div align="center">
+
+**THINK → DESIGN → DEVELOP → DEBUG → DEPLOY**
+
+<br/>
+
+<img src="https://img.shields.io/badge/BUILD-FF3030?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/INNOVATE-FF3030?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/LEARN-FF3030?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/REPEAT-FF3030?style=for-the-badge&labelColor=0D1117" />
+
+</div>
+
+---
+
+<!-- ===================== CONNECT ===================== -->
+
+<h2 align="center">◈ LET'S CONNECT & COLLABORATE</h2>
+
+<div align="center">
+
+I'm always interested in connecting with developers, exploring new technologies, collaborating on projects and building meaningful software solutions.
+
+**Have an interesting idea or project? Let's connect!**
+
+<br/>
+
+<a href="https://github.com/harshtrivedi4480-cyber">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/harsh-trivedi-6b972539/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=3000&pause=1000&color=FF3030&center=true&vCenter=true&width=650&height=40&lines=BUILDING+THE+FUTURE+ONE+PROJECT+AT+A+TIME;CODE.+CREATE.+INNOVATE.+REPEAT.;KEEP+LEARNING.+KEEP+BUILDING." alt="Footer Animation" />
+
+<br/>
+
+**THANK YOU FOR VISITING MY PROFILE!** 🔥
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF3030,50:990000,100:0D1117&height=120&section=footer" width="100%" />
+
+</div>
